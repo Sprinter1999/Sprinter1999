@@ -7,7 +7,7 @@
  <img align="right" src="https://github-readme-stats.vercel.app/api?username=sprinter1999&show_icons=true&icon_color=0366d6&bg_color=ffffff&hide_title=true" />
  -->
  
-- 🍁 I'm Xuefen (雪枫 in Chinese), a final-year Ph.D. student @[Institute of Computing Technology of Chinese Academy of Sciences](http://www.ict.ac.cn/), received my bachelor degree@[BUPT](https://scs.bupt.edu.cn/) in the summer of 2021. 
+- 🍁 I'm Xuefen (雪枫 in Chinese), a staff engineer @[KargoBot](http://www.kargobot.ai/), received my doctor degree@[Institute of Computing Technology of Chinese Academy of Sciences](http://www.ict.ac.cn/) and bachelor degree@[BUPT](https://scs.bupt.edu.cn/) in the summer of 2026 and 2021, respectively. 
 - 🌱 My research interest mainly includes `weakly supervised learning`, `misinformation`, `AutoDrive` and `various deep learning applications`. Previously, I've gained industry experience at AMD, Li Auto and Meituan. I'm passionate about uncovering valuable & unsettled research topics, so perhaps we can collaborate to do some interesting things😆.
 - 📫 You can reach me via my email: jiangxf0903@gmail.com, visit my [personal website](https://sprinter1999.github.io/website/), or view my [Google scholar](https://scholar.google.com/citations?user=ccOCPpEAAAAJ).
 - 🌼 I love films & anime & [sightseeing](https://www.instagram.com/snowmaker1999/) & music & night & sleeping a lot.
