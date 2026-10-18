@@ -32,6 +32,8 @@ Here are some ideas to get you started:
 ----
 
 ### 💬 Recent News~ ([more updates in here](https://sprinter1999.github.io/website/))
+- 😈 [2026.10] We propose an elegant efficient LLM multi-agent scheduling framework [**ACTS**](https://acts-mas.github.io/ACTS/).
+- 🚛 [2026.9] We've finished four new research papers in recent weeks regarding 3D reconstruction and end-to-end autonomous driving. Hope these could be available on arXiv early : )
 - 🐱 [2026.4-7] Our [**Zofia**](https://github.com/SakiRinn/ZoFia) (about misinformation) is accepted by **ACL'26 Findings**. Meanwhile, our [**TriTAN**](https://github.com/Sprinter1999/TriTAN) about robust image retrieval is accepted by **IEEE TBD** and [**Refiner**](https://github.com/Sprinter1999/Refiner) is accepetd by **JCST**.
 - 🥳 [2026.2] It is excited to share our twins **TransDiffuser&LightVLA** are accepted by **ICRA'26**, see you in Vienna!
 - 🧩 [2025.12] Our research paper [**FedROM**](https://github.com/Sprinter1999/ROM) got accepted by **IEEE TMC**. Anyway, 2025.12.18 should be remembered💦.
