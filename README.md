@@ -32,9 +32,9 @@ Here are some ideas to get you started:
 ----
 
 ### 💬 Recent News~ ([more updates in here](https://sprinter1999.github.io/website/))
+- 🤖 [2026.12] [**FoMoVLA**](https://github.com/may210297/FoMoVLA) is accepted by **AAAI'27**, and please stay kindly tuned for our future works.
 - 😈 [2026.10] We propose an elegant efficient LLM multi-agent scheduling framework [**ACTS**](https://acts-mas.github.io/ACTS/).
-- 🚛 [2026.9] We've finished four new research papers in recent weeks regarding 3D reconstruction and end-to-end autonomous driving. Hope these could be available on arXiv early : )
-- 🐱 [2026.4-7] Our [**Zofia**](https://github.com/SakiRinn/ZoFia) (about misinformation) is accepted by **ACL'26 Findings**. Meanwhile, our [**TriTAN**](https://github.com/Sprinter1999/TriTAN) about robust image retrieval is accepted by **IEEE TBD** and [**Refiner**](https://github.com/Sprinter1999/Refiner) is accepetd by **JCST**.
+- 🐱 [2026.4-7] Our [**Zofia**](https://github.com/SakiRinn/ZoFia) (about misinformation) is accepted by **ACL'26 Findings**, [**TriTAN**](https://github.com/Sprinter1999/TriTAN) about robust image retrieval is accepted by **IEEE TBD**, [**Refiner**](https://github.com/Sprinter1999/Refiner) is accepted by **JCST**, and [**FedRG**](https://github.com/Tianjoker/FedRG) is accepted by **CVPR'26**. These make the nuanced ending of my PhD period :)
 - 🥳 [2026.2] It is excited to share our twins **TransDiffuser&LightVLA** are accepted by **ICRA'26**, see you in Vienna!
 - 🧩 [2025.12] Our research paper [**FedROM**](https://github.com/Sprinter1999/ROM) got accepted by **IEEE TMC**. Anyway, 2025.12.18 should be remembered💦.
 - 🤖 [2025.5-9] We propose [**LightVLA**](https://liauto-research.github.io/LightVLA/) which achieves the state-of-the-art performance on the LIBERO benchmark with significantly reduced inferency overhead, and our [**TransDiffuser**](https://arxiv.org/abs/2505.09315) achieves the new state-of-the-art performance in the NAVSIM leaderboard.
