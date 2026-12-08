@@ -32,6 +32,7 @@ Here are some ideas to get you started:
 ----
 
 ### 💬 Recent News~ ([more updates in here](https://sprinter1999.github.io/website/))
+- 🧊 [2026.12] We release [**VGGT-R**](https://gezbww.github.io/VGGT-R/) ([arXiv](https://arxiv.org/abs/2612.07812)), which accelerates VGGT by treating pretrained register tokens as cross-frame proxies, with up to a 3.2× speedup on 1,000 frames.
 - 🤖 [2026.12] [**FoMoVLA**](https://github.com/may210297/FoMoVLA) is accepted by **AAAI'27**, and please stay kindly tuned for our future works.
 - 😈 [2026.10] We propose an elegant efficient LLM multi-agent scheduling framework [**ACTS**](https://acts-mas.github.io/ACTS/).
 - 🐱 [2026.4-7] Our [**Zofia**](https://github.com/SakiRinn/ZoFia) (about misinformation) is accepted by **ACL'26 Findings**, [**TriTAN**](https://github.com/Sprinter1999/TriTAN) about robust image retrieval is accepted by **IEEE TBD**, [**Refiner**](https://github.com/Sprinter1999/Refiner) is accepted by **JCST**, and [**FedRG**](https://github.com/Tianjoker/FedRG) is accepted by **CVPR'26**. These make the nuanced ending of my PhD period :)
